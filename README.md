@@ -1,11 +1,153 @@
-# ESP32-S3 DEVKITC-1 PROTOBOARD 90° — ESP32-S3-DevKitC-1 (44 pinos) em pé na protoboard
+<div align="center">
 
-Placa adaptadora da **Zat Electronic**: a **ESP32-S3-DevKitC-1 (ESP32-S3-WROOM-1, 44 pinos)** encaixa em 2 barras fêmea 1×22 e **todos os 44 pinos** saem numa **barra de pinos 1×44 a 90°** na borda de baixo. A placa fica **em pé na protoboard** e ocupa só **uma linha de furos por pino**.
+<img src="imagem_1.png" alt="ESP32-S3 DEVKITC-1 PROTOBOARD 90° — render 3D" width="920"/>
 
-<p align="center">
-  <img src="imagem_2.png" width="90%">
-</p>
+# ESP32-S3 DEVKITC-1 PROTOBOARD 90°
 
+### ESP32-S3 DevKitC-1 de 44 pinos, em pé na protoboard
+
+**44 pinos expostos · encaixe removível · mais espaço para criar**
+
+[![KiCad](https://img.shields.io/badge/KiCad-10-blue?logo=kicad&logoColor=white)](https://www.kicad.org/)
+[![PCB](https://img.shields.io/badge/PCB-2%20camadas-426FB6)](#especifica%C3%A7%C3%B5es-da-pcb)
+[![Montagem](https://img.shields.io/badge/Montagem-100%25%20PTH-blueviolet)](#lista-de-materiais)
+[![Parceria](https://img.shields.io/badge/Parceria-NextPCB-e53935)](#nextpcb-%C3%97-zat-electronic)
+[![Projeto](https://img.shields.io/badge/Projeto-ZAT%20ELECTRONIC-black)](https://github.com/zatelectronic)
+[![Brasil](https://img.shields.io/badge/Projetado%20no-Brasil%20%F0%9F%87%A7%F0%9F%87%B7-009c3b)](.)
+
+**ZAT ELECTRONIC × NextPCB** · Projeto de hardware aberto · Osasco, Brasil
+
+</div>
+
+---
+
+## Uma parceria que transforma uma ideia em placa
+
+A **ZAT ELECTRONIC** e a **NextPCB** estão juntas neste projeto para aproximar o projeto eletrônico da fabricação de PCB. Esta placa faz parte de uma família de adaptadores de protoboard criada para resolver um problema cotidiano de makers e educadores: o espaço ocupado pelas placas de desenvolvimento durante a prototipagem.
+
+### O conceito em uma frase
+
+> 44 sinais visíveis. Uma demonstração clara de densidade de pinagem, documentação e encaixe mecânico.
+
+### Sobre o projeto
+
+O adaptador transforma a ESP32-S3-DevKitC-1 de 44 pinos em uma plataforma vertical para protoboard. Duas barras fêmeas mantêm a DevKit removível; um conector de borda 1×44 a 90° apresenta toda a pinagem na protoboard, preservando espaço para o circuito ao redor.
+
+A placa foi pensada também como referência de bancada: identificação dos pinos na frente e tabelas no verso com funções GPIO, ADC, touch, UART, I²C, SPI, USB, JTAG, boot e observações sobre PSRAM. A região sob a antena do ESP32-S3-WROOM-1 tem keepout de cobre; a malha GND ocupa as duas faces.
+
+## NextPCB × ZAT ELECTRONIC
+
+### Engenharia aberta. Fabricação profissional. Conhecimento compartilhado.
+
+Esta colaboração dá visibilidade ao caminho completo do hardware: **conceito → esquemático → PCB → fabricação → montagem → demonstração**. Os arquivos do projeto estão organizados para que a equipe de marketing e a comunidade técnica possam explorar tanto a solução quanto os detalhes de engenharia.
+
+| O que torna o projeto uma boa história | O que o público pode acompanhar |
+|---|---|
+| Solução visual e fácil de entender | Da placa renderizada à PCB fabricada |
+| Arquivos KiCad e pacote Gerber disponíveis | Leitura do pacote de produção e da serigrafia |
+| Construção 100% through-hole | Montagem, encaixe do módulo e inserção na protoboard |
+| Pinagem e notas técnicas impressas na própria placa | Demonstração prática e dicas de uso seguro |
+| Aplicação em educação, makerspaces e prototipagem | Um projeto aberto criado no Brasil |
+
+### Conteúdo editorial da parceria
+
+A história pode ser apresentada em formatos complementares, conforme o calendário combinado entre as equipes:
+
+- **Vídeo principal:** objetivo do adaptador, arquivos de fabricação, placa recebida, montagem e demonstração.
+- **Vídeos curtos:** encaixe do módulo, conexão à protoboard e destaques de design.
+- **Publicações sociais:** renders, bastidores, detalhes técnicos e chamada para o repositório.
+- **Projeto aberto:** arquivos de hardware e instruções acessíveis à comunidade.
+
+> O README documenta a parceria confirmada. Os links de campanha e materiais finais de divulgação poderão ser acrescentados quando publicados.
+
+## Galeria de renders
+
+<div align="center">
+
+<img src="imagem_2.png" alt="ESP32-S3 DevKitC-1 · 44 pinos montado no adaptador — vista 3D" width="86%"/>
+
+*Vista montada: módulo removível, placa adaptadora e conector de borda a 90°.*
+
+<img src="imagem_3.png" alt="Verso da placa com mapa de funções e identificação dos pinos" width="86%"/>
+
+*Vista do verso: referência de sinais, alimentação e orientações de uso.*
+
+</div>
+
+## Destaques de engenharia
+
+- **Pinagem direta e legível:** pino *n* do conector lateral corresponde ao pino *n* do módulo, conforme a orientação indicada no projeto.
+- **Construção acessível:** montagem 100% PTH com soquetes para remover e substituir a placa de desenvolvimento.
+- **Referência incorporada:** nomes de pinos, GND em destaque e tabelas funcionais na serigrafia.
+- **Projeto documentado:** esquemático hierárquico, layout PCB, modelos 3D e revisão registrados no repositório.
+- **Pensado para prototipagem:** posicionamento vertical que devolve área de trabalho à protoboard.
+
+## Especificações da PCB
+
+| Parâmetro | Especificação |
+|---|---|
+| Placa compatível | ESP32-S3-DevKitC-1 · ESP32-S3-WROOM-1 · versão de 44 pinos |
+| Dimensões | 130,47 × 51,97 mm |
+| Camadas | 2 · F.Cu e B.Cu |
+| Montagem | 100% through-hole (PTH/THT) |
+| Conector para protoboard | 1×44 a 90° · passo 2,54 mm (alternativa 1×40 + 1×04) |
+| Soquetes do módulo | 2 barras fêmeas 1×22 · fileiras a 22,86 mm |
+| Estratégia de roteamento | Sinais em uma face, sem vias; zona GND conforme descrito nas notas do projeto |
+| Ferramenta CAD | KiCad 10 |
+| Revisão documentada | R01 · 14/11/2026 |
+
+## Arquivos para fabricação e projeto
+
+O repositório inclui o projeto KiCad editável, esquemático, PCB, renderizações 3D, modelos STEP e um pacote ZIP de produção. O ZIP contém os arquivos Gerber e de furação preparados para cotação e revisão de fabricação.
+
+| Recurso | Arquivo |
+|---|---|
+| **Pacote Gerber + furação** | [production/ESP32-S3_DEVKITC-1_PROTOBOARD_90__ESP32-S3_DevKitC-1_44_pinos_em_pé_na_protoboard_R01.zip](production/ESP32-S3_DEVKITC-1_PROTOBOARD_90__ESP32-S3_DevKitC-1_44_pinos_em_pé_na_protoboard_R01.zip) |
+| Projeto KiCad | [ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pro](ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pro) |
+| Placa PCB | [ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb](ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb) |
+| Esquemático principal | [ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_sch](ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_sch) |
+| Modelos 3D | [packages3D/](packages3D/) |
+| Notas de revisão | [LEIA-ME_REVISAO_R01.md](LEIA-ME_REVISAO_R01.md) |
+
+### Fabricação na NextPCB
+
+1. Baixe o ZIP de produção indicado acima.
+2. Abra a página de pedido da [NextPCB](https://www.nextpcb.com/) e envie os arquivos Gerber.
+3. Confira os parâmetros interpretados pelo sistema — dimensões, número de camadas e demais opções — antes de confirmar o pedido.
+4. Consulte a [orientação oficial de pedido de PCB da NextPCB](https://support.nextpcb.com/portal/en/kb/articles/how-to-place-a-pcb-order).
+
+> Antes de fabricar, confira a revisão, visualize os Gerbers e confirme as dimensões e o encaixe com o modelo físico específico da sua placa de desenvolvimento.
+
+## Montagem e uso
+
+A lista de materiais, orientação de encaixe, tabela de pinagem e cuidados elétricos estão nas seções técnicas abaixo. Recomenda-se montar e inspecionar a placa sem alimentação; em seguida, encaixar o módulo na orientação descrita e testar as conexões antes de ligar periféricos.
+
+### Verificações antes da fabricação
+
+As notas R01 registram conferências de correspondência esquemático/PCB, ERC simulado, serigrafia, keepout da antena e folgas. Antes de fabricar, confira o modelo exato da DevKitC-1 e rode ERC/DRC no KiCad 10.
+
+## Projeto no GitHub
+
+[Abrir o repositório ESP32_S3_DEVKITC_PROTOBOARD_90](https://github.com/zatelectronic/ESP32_S3_DEVKITC_PROTOBOARD_90) · [Canal YouTube](https://youtube.com/@kennethzat) · [Instagram](https://instagram.com/zatelectronic) · [LinkedIn](https://linkedin.com/in/kennethzat)
+
+<details>
+<summary><b>English brief for the NextPCB marketing team</b></summary>
+
+ZAT ELECTRONIC and NextPCB are partners on this Brazil-designed open hardware project. The adapter stands a popular development board upright on a breadboard, exposes every edge pin through a right-angle header, and adds a practical pinout guide to the PCB itself. KiCad source files, 3D renders, revision notes, and a Gerber/drill package are included. The project offers a clear visual story from design and fabrication through through-hole assembly and a live prototyping demonstration.
+
+</details>
+
+## Navegação
+
+- [Funcionalidades e dados da placa](#funcionalidades)
+- [Pinagem completa](#pinagem-da-barra-j1-vista-de-cima-da-esquerda-para-a-direita)
+- [Montagem e cuidados elétricos](#montagem)
+- [Lista de materiais](#lista-de-materiais)
+- [Esquemático e arquivos](#esquem%C3%A1tico-kicad-10)
+- [Galeria de renders](#galeria-de-renders)
+- [NextPCB × ZAT ELECTRONIC](#nextpcb--zat-electronic)
+
+---
 ## Funcionalidades
 - ✅ **ESP32-S3-DevKitC-1 44 pinos** removível, em 2 barras fêmea 1×22 (fileiras a 22,86 mm)
 - ✅ **Barra 1×44 90°** na borda: **pino n da barra = pino n da DevKit** (1 → 44 da esquerda para a direita, vista de cima)
@@ -35,10 +177,6 @@ Placa adaptadora da **Zat Electronic**: a **ESP32-S3-DevKitC-1 (ESP32-S3-WROOM-1
 | 11 | GPIO18 (RX1) | 22 | GND | 33 | GPIO36 (PSRAM*) | 44 | GND |
 
 ## Verso da placa (mapa dos GPIO)
-
-<p align="center">
-  <img src="imagem_3.png" width="90%">
-</p>
 
 Como ler: `ADC1_3` = ADC1 canal 3; `T4` = toque 4; `boot` = pino de inicialização (GPIO0, 3, 45, 46) — evite carga que force nível na partida; `PSRAM*` = GPIO35-37 usados pela PSRAM octal nos módulos N8R8/N16R8 (não use nesses módulos).
 

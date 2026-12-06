@@ -2339,7 +2339,7 @@
 			(uuid "8882e78c-617f-5fe7-9706-dfae2b0748c8")
 		)
 		(embedded_fonts no)
-		(model "${ZAT_ESP32_3D}/ESP32-S3-DevKitC.step"
+		(model "${KIPRJMOD}/packages3D/ESP32-S3-DevKitC.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6071,9 +6071,9 @@
 			(uuid "83f9d1aa-0fa6-4727-8b0a-fb13c9dc5e17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x40_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/packages3D/PinHeader_1x04_P2.54mm_Horizontal.step"
 			(offset
-				(xyz 0 109.22 0)
+				(xyz 0 7.62 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6082,9 +6082,9 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/packages3D/PinHeader_1x40_P2.54mm_Horizontal.step"
 			(offset
-				(xyz 0 7.62 0)
+				(xyz 0 109.22 0)
 			)
 			(scale
 				(xyz 1 1 1)

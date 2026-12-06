@@ -1,0 +1,96 @@
+Documento: C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90\Production_ZAT\DOC_TECNICO_Kenneth_Zat_RevR01.pdf
+» Verificando kicad-cli
+kicad-cli: C:\Program Files\KiCad\10.0\bin\kicad-cli.exe  (10.0.8)
+» Lendo hierarquia do esquemático
+» Exportando esquema elétrico (kicad-cli)
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" sch export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\sch.pdf --theme MEGABRAS_WHITE --no-background-color "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90\ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_sch"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\sch.pdf'.
+   Feito.
+Links entre folhas convertidos: 4
+Esquemático: 3 página(s), 4 referências localizadas
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\edge_0.pdf --layers Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 0 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\edge_0.pdf'.
+   Feito.
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\edge_1.pdf --layers Edge.Cuts --mode-single --mirror --theme MEGABRAS_WHITE --drill-shape-opt 0 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\edge_1.pdf'.
+   Feito.
+» Plotando vista: Visão geral — Top
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_00.pdf --layers F.Cu,F.Silkscreen,Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 2 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_00.pdf'.
+   Feito.
+» Plotando vista: Visão geral — Bottom
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_01.pdf --layers B.Cu,B.Silkscreen,Edge.Cuts --mode-single --mirror --theme MEGABRAS_WHITE --drill-shape-opt 2 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_01.pdf'.
+   Feito.
+» Plotando vista: Montagem — Top
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_02.pdf --layers F.Fab,F.Silkscreen,Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 0 --sketch-pads-on-fab-layers --crossout-DNP-footprints-on-fab-layers "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_02.pdf'.
+   Feito.
+» Plotando vista: Montagem — Bottom
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_03.pdf --layers B.Fab,B.Silkscreen,Edge.Cuts --mode-single --mirror --theme MEGABRAS_WHITE --drill-shape-opt 0 --sketch-pads-on-fab-layers --crossout-DNP-footprints-on-fab-layers "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_03.pdf'.
+   Feito.
+» Plotando vista: Cobre — F.Cu
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_04.pdf --layers F.Cu,Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 2 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_04.pdf'.
+   Feito.
+» Plotando vista: Cobre — B.Cu
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_05.pdf --layers B.Cu,Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 2 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_05.pdf'.
+   Feito.
+» Plotando vista: Máscara de solda — Top
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_06.pdf --layers F.Mask,Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 0 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_06.pdf'.
+   Feito.
+» Plotando vista: Máscara de solda — Bottom
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_07.pdf --layers B.Mask,Edge.Cuts --mode-single --mirror --theme MEGABRAS_WHITE --drill-shape-opt 0 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_07.pdf'.
+   Feito.
+» Plotando vista: Pasta de solda (stencil) — Top
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_08.pdf --layers F.Paste,Edge.Cuts --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 0 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_08.pdf'.
+   Feito.
+» Plotando vista: Mecânico / furação
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb export pdf -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_09.pdf --layers Edge.Cuts,User.Drawings,User.Comments --mode-single --theme MEGABRAS_WHITE --drill-shape-opt 0 "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Foi plotado para 'C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\view_09.pdf'.
+   Feito.
+Render 3D: 3600 x 2400 px, qualidade high
+» Renderizando 3D: top
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb render -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\render_top.png --width 3600 --height 2400 --quality high --background transparent --use-board-stackup-colors --preset follow_pcb_editor --side top "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Renderizando: 92 
+   Renderizando: 97 
+   Renderizando: 100 
+   Renderizando: Shader de pós-processamento
+   Tempo da renderização 25,894 s
+   Uma imagem renderizada em 3D foi criada com sucesso
+» Renderizando 3D: bottom
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb render -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\render_bottom.png --width 3600 --height 2400 --quality high --background transparent --use-board-stackup-colors --preset follow_pcb_editor --side bottom "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Renderizando: 94 
+   Renderizando: 99 
+   Renderizando: 100 
+   Renderizando: Shader de pós-processamento
+   Tempo da renderização 26,246 s
+   Uma imagem renderizada em 3D foi criada com sucesso
+» Renderizando 3D: iso
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" pcb render -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\render_iso.png --width 3600 --height 2400 --quality high --background transparent --use-board-stackup-colors --preset follow_pcb_editor --side top --rotate -45,0,45 --perspective "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90/ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb"
+   Renderizando: 95 
+   Renderizando: 100 
+   Renderizando: 100 
+   Renderizando: Shader de pós-processamento
+   Tempo da renderização 24,708 s
+   Uma imagem renderizada em 3D foi criada com sucesso
+BOM interativa: C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90\Production_ZAT\BOM_INTERATIVA_Kenneth_Zat_RevR01.html
+» Gerando Board View (esquema ↔ placa)
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" sch export netlist -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\bv_net.net "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90\ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_sch"
+$ "C:\Program Files\KiCad\10.0\bin\kicad-cli.exe" sch export svg -o C:\Users\user\AppData\Local\Temp\techdoc_bb5p3azh\bv_svg --theme MEGABRAS_WHITE "C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90\ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_sch"
+Board View — esquema: 3 folha(s), 40 redes, 86/86 fios com rede identificada
+Board View: 3 de 3 folhas com desenho do esquema
+Board View: 1 grupo(s) de redes (barramentos/interfaces), 3 rede(s) de alimentação, 2 net class(es)
+Board View: 40 redes, 3 componentes, 3 folha(s) — 1.9 MB
+Board View: C:/Users/user/OneDrive/DOC/KiCad/Projetos/1 ARQUIVADOS NO GITHUB/ESP32_S3_DEVKITC_PROTOBOARD_90\Production_ZAT\BOARD_VIEW_Kenneth_Zat_RevR01.html
+» Diagramando páginas
+» Montando PDF e criando a navegação
+Contorno dos pads: 4 vista(s), 352 pad(s)
+Links internos criados: 422
+Caixas de montagem no PDF: 2
+» Concluído em 102.3 s — 24 páginas

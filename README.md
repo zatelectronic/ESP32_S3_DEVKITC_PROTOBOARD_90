@@ -11,7 +11,7 @@
 [![KiCad](https://img.shields.io/badge/KiCad-10-blue?logo=kicad&logoColor=white)](https://www.kicad.org/)
 [![PCB](https://img.shields.io/badge/PCB-2%20camadas-426FB6)](#especifica%C3%A7%C3%B5es-da-pcb)
 [![Montagem](https://img.shields.io/badge/Montagem-100%25%20PTH-blueviolet)](#lista-de-materiais)
-[![Parceria](https://img.shields.io/badge/Parceria-NextPCB-e53935)](#nextpcb-%C3%97-zat-electronic)
+[![Parceria](https://img.shields.io/badge/Parceria-NextPCB-e53935)](#parceria-nextpcb-e-zat-electronic)
 [![Projeto](https://img.shields.io/badge/Projeto-ZAT%20ELECTRONIC-black)](https://github.com/zatelectronic)
 [![Brasil](https://img.shields.io/badge/Projetado%20no-Brasil%20%F0%9F%87%A7%F0%9F%87%B7-009c3b)](.)
 
@@ -35,7 +35,7 @@ O adaptador transforma a ESP32-S3-DevKitC-1 de 44 pinos em uma plataforma vertic
 
 A placa foi pensada também como referência de bancada: identificação dos pinos na frente e tabelas no verso com funções GPIO, ADC, touch, UART, I²C, SPI, USB, JTAG, boot e observações sobre PSRAM. A região sob a antena do ESP32-S3-WROOM-1 tem keepout de cobre; a malha GND ocupa as duas faces.
 
-## NextPCB × ZAT ELECTRONIC
+## Parceria NextPCB e ZAT ELECTRONIC
 
 ### Engenharia aberta. Fabricação profissional. Conhecimento compartilhado.
 
@@ -45,7 +45,7 @@ Esta colaboração dá visibilidade ao caminho completo do hardware: **conceito 
 |---|---|
 | Solução visual e fácil de entender | Da placa renderizada à PCB fabricada |
 | Arquivos KiCad e pacote Gerber disponíveis | Leitura do pacote de produção e da serigrafia |
-| Construção 100% through-hole | Montagem, encaixe do módulo e inserção na protoboard |
+| Montagem 100% por furos (PTH) | Montagem, encaixe do módulo e inserção na protoboard |
 | Pinagem e notas técnicas impressas na própria placa | Demonstração prática e dicas de uso seguro |
 | Aplicação em educação, makerspaces e prototipagem | Um projeto aberto criado no Brasil |
 
@@ -77,7 +77,7 @@ A história pode ser apresentada em formatos complementares, conforme o calendá
 ## Destaques de engenharia
 
 - **Pinagem direta e legível:** pino *n* do conector lateral corresponde ao pino *n* do módulo, conforme a orientação indicada no projeto.
-- **Construção acessível:** montagem 100% PTH com soquetes para remover e substituir a placa de desenvolvimento.
+- **Construção acessível:** montagem 100% por furos (PTH) com soquetes para remover e substituir a placa de desenvolvimento.
 - **Referência incorporada:** nomes de pinos, GND em destaque e tabelas funcionais na serigrafia.
 - **Projeto documentado:** esquemático hierárquico, layout PCB, modelos 3D e revisão registrados no repositório.
 - **Pensado para prototipagem:** posicionamento vertical que devolve área de trabalho à protoboard.
@@ -89,7 +89,7 @@ A história pode ser apresentada em formatos complementares, conforme o calendá
 | Placa compatível | ESP32-S3-DevKitC-1 · ESP32-S3-WROOM-1 · versão de 44 pinos |
 | Dimensões | 130,47 × 51,97 mm |
 | Camadas | 2 · F.Cu e B.Cu |
-| Montagem | 100% through-hole (PTH/THT) |
+| Montagem | 100% por furos metalizados (PTH) |
 | Conector para protoboard | 1×44 a 90° · passo 2,54 mm (alternativa 1×40 + 1×04) |
 | Soquetes do módulo | 2 barras fêmeas 1×22 · fileiras a 22,86 mm |
 | Estratégia de roteamento | Sinais em uma face, sem vias; zona GND conforme descrito nas notas do projeto |
@@ -133,7 +133,7 @@ As notas R01 registram conferências de correspondência esquemático/PCB, ERC s
 <details>
 <summary><b>English brief for the NextPCB marketing team</b></summary>
 
-ZAT ELECTRONIC and NextPCB are partners on this Brazil-designed open hardware project. The adapter stands a popular development board upright on a breadboard, exposes every edge pin through a right-angle header, and adds a practical pinout guide to the PCB itself. KiCad source files, 3D renders, revision notes, and a Gerber/drill package are included. The project offers a clear visual story from design and fabrication through through-hole assembly and a live prototyping demonstration.
+This ZAT ELECTRONIC and NextPCB partner project adapts the 44-pin ESP32-S3-DevKitC-1 for upright breadboard use. The 1×44 right-angle connector exposes the complete edge pinout; the reverse-side guide covers interfaces, boot pins, and PSRAM notes. The PCB includes an antenna keepout and ground zones on both faces. KiCad source, 3D renders, revision notes, and Gerber/drill production files are included. Campaign story: a dense, clearly labeled board from fabrication through assembly and ESP32-S3 demonstrations.
 
 </details>
 
@@ -145,7 +145,7 @@ ZAT ELECTRONIC and NextPCB are partners on this Brazil-designed open hardware pr
 - [Lista de materiais](#lista-de-materiais)
 - [Esquemático e arquivos](#esquem%C3%A1tico-kicad-10)
 - [Galeria de renders](#galeria-de-renders)
-- [NextPCB × ZAT ELECTRONIC](#nextpcb--zat-electronic)
+- [NextPCB × ZAT ELECTRONIC](#parceria-nextpcb-e-zat-electronic)
 
 ---
 ## Funcionalidades

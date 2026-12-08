@@ -9,27 +9,44 @@
 
 <br/>
 
+<table>
+<tr>
+<td align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/zat-logo-dark.png">
+  <img src="assets/zat-logo-light.png" alt="ZAT ELECTRONIC" width="190">
+</picture>
+
+</td>
+<td align="center"><h1>×</h1></td>
+<td align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nextpcb-logo-dark.svg">
-  <img src="assets/nextpcb-logo-light.svg" alt="NextPCB" height="46">
+  <img src="assets/nextpcb-logo-light.svg" alt="NextPCB" width="230">
 </picture>
+
+</td>
+</tr>
+</table>
 
 ### 🤝 Edição oficial **ZAT ELECTRONIC × [NextPCB](https://www.nextpcb.com/)**
 
 **A ESP32-S3-DevKitC-1 em pé na protoboard: 44 pinos numa única fileira, a protoboard inteira livre e o mapa dos GPIO impresso no verso.** 🚀
 
-[![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0?style=for-the-badge&logo=kicad&logoColor=white)](https://www.kicad.org/)
-[![NextPCB](https://img.shields.io/badge/Parceria-NextPCB-CC0000?style=for-the-badge)](#-parceria-zat-electronic--nextpcb)
-[![Open Source Hardware](https://img.shields.io/badge/Open%20Source-Hardware-2ea44f?style=for-the-badge&logo=opensourcehardware&logoColor=white)](https://www.oshwa.org/)
-[![Made in Brazil](https://img.shields.io/badge/Made%20in-Brazil%20%F0%9F%87%A7%F0%9F%87%B7-009c3b?style=for-the-badge)](#-sobre-o-autor)
-[![Licença](https://img.shields.io/badge/Licen%C3%A7a-CERN--OHL--S--2.0-0033A0?style=for-the-badge)](LICENSE)
+[![KiCad 10](assets/badges/kicad.svg)](https://www.kicad.org/)
+[![Parceria NextPCB](assets/badges/nextpcb.svg)](#-parceria-zat-electronic--nextpcb)
+[![Open Source Hardware](assets/badges/oshw.svg)](https://www.oshwa.org/)
+[![Made in Brazil](assets/badges/brasil.svg)](#-sobre-o-autor)
+[![Licença CERN-OHL-S-2.0](assets/badges/licenca.svg)](LICENSE)
 
-[![Pinos](https://img.shields.io/badge/%F0%9F%93%8D%20Pinos-44-0ea5e9)](#-pinagem-da-barra-j1)
-[![Camadas](https://img.shields.io/badge/%F0%9F%A7%B1%20Camadas-2-426FB6)](#-dados-da-pcb)
-[![Vias](https://img.shields.io/badge/%F0%9F%95%B3%EF%B8%8F%20Vias-0-success)](#-dados-da-pcb)
-[![Montagem](https://img.shields.io/badge/%F0%9F%94%A9%20Montagem-100%25%20THT-blueviolet)](#-lista-de-materiais)
-[![Gerber](https://img.shields.io/badge/%F0%9F%93%A6%20Gerber-pronto-orange)](production/)
-[![Revisão](https://img.shields.io/badge/%F0%9F%8F%B7%EF%B8%8F%20Revis%C3%A3o-R01%20%C2%B7%20Edi%C3%A7%C3%A3o%20NextPCB-black)](#-histórico)
+[![Pinos](assets/badges/pinos.svg)](#-pinagem-da-barra-j1)
+[![Camadas](assets/badges/camadas.svg)](#-dados-da-pcb)
+[![Vias](assets/badges/vias.svg)](#-dados-da-pcb)
+[![Montagem](assets/badges/montagem.svg)](#-lista-de-materiais)
+[![Gerber](assets/badges/gerber.svg)](production/)
+[![Revisão](assets/badges/revisao.svg)](#-histórico)
 
 </div>
 
@@ -91,14 +108,23 @@
 
 <table>
 <tr>
-<td align="center" width="45%"><h2>⚡ ZAT ELECTRONIC</h2>Projeto, esquemático, layout e documentação<br/>Osasco/SP · Brasil 🇧🇷</td>
+<td align="center" width="45%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/zat-logo-dark.png">
+  <img src="assets/zat-logo-light.png" alt="ZAT ELECTRONIC" width="220">
+</picture>
+
+Projeto, esquemático, layout e documentação<br/>Osasco/SP · Brasil <img src="assets/flag-br.svg" height="14" alt="Brasil"/>
+
+</td>
 <td align="center" width="10%"><h1>×</h1></td>
 <td align="center" width="45%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nextpcb-logo-dark.svg">
   <img src="assets/nextpcb-logo-light.svg" alt="NextPCB" width="240">
 </picture>
-<br/>Fabricação das placas<br/>Shenzhen · China 🇨🇳</td>
+<br/>Fabricação das placas<br/>Shenzhen · China <img src="assets/flag-cn.svg" height="14" alt="China"/></td>
 </tr>
 </table>
 
@@ -153,7 +179,7 @@ Todo o caminho será mostrado em público, do arquivo Gerber saindo do KiCad at�
 
 ### 🙏 Agradecimento
 
-Meu muito obrigado à **NextPCB** e à equipe de Marketing e Operações pelo apoio à série Protoboard 90° e pela confiança no trabalho da ZAT ELECTRONIC. Parcerias assim levam a fabricação profissional de PCB a mais makers, estudantes e professores, e fazem projetos abertos como este chegarem mais longe. 🇧🇷🤝🌏
+Meu muito obrigado à **NextPCB** e à equipe de Marketing e Operações pelo apoio à série Protoboard 90° e pela confiança no trabalho da ZAT ELECTRONIC. Parcerias assim levam a fabricação profissional de PCB a mais makers, estudantes e professores, e fazem projetos abertos como este chegarem mais longe. <img src="assets/flag-br.svg" height="14" alt="Brasil"/> 🤝 <img src="assets/flag-cn.svg" height="14" alt="China"/>
 
 ---
 
@@ -251,7 +277,7 @@ Todos os sinais numa face só, sem vias e sem cruzamentos.
 </td>
 <td width="33%" valign="top">
 
-### 🇧🇷 Made in Brazil
+### <img src="assets/flag-br.svg" height="18" alt="Brasil"/> Made in Brazil
 Bandeira do Brasil e MADE IN BRAZIL na frente e no verso.
 
 </td>
@@ -493,7 +519,7 @@ ESP32_S3_DEVKITC_PROTOBOARD_90/
 ├── 📍 BARRA_90.kicad_sch                # folha 3: barra 90°
 ├── 🟥 ESP32_S3_DEVKITC_PROTOBOARD_90.kicad_pcb    # layout da PCB
 ├── 🖼️ Zat_TitleBlock.kicad_wks          # moldura ZAT ELECTRONIC
-├── 🎨 assets/                           # banner, divisor, rodapé e logo NextPCB
+├── 🎨 assets/                           # banner, selos, bandeiras, logos ZAT e NextPCB
 ├── 🧊 packages3D/                       # modelos 3D dos renders
 │   ├── ESP32-S3-DevKitC.step
 │   ├── PinHeader_1x40_P2.54mm_Horizontal.step
@@ -533,7 +559,7 @@ ESP32_S3_DEVKITC_PROTOBOARD_90/
 ## 🌎 English
 
 <details open>
-<summary><b>🇺🇸 Project summary for the international community</b></summary>
+<summary><b>🌎 Project summary for the international community</b></summary>
 
 <br/>
 
@@ -546,7 +572,7 @@ ESP32_S3_DEVKITC_PROTOBOARD_90/
 - 🧲 Removable dev board · pin *n* of the header = pin *n* of the board
 - 🛠️ Designed in **KiCad 10** · Gerber and drill files ready in [`production/`](production/)
 
-🤝 This **co-branded edition** is made **in partnership with [NextPCB](https://www.nextpcb.com/)**: the NextPCB logo is on the silkscreen of the three Protoboard 90° boards and the prototypes are manufactured by NextPCB. The whole journey, from KiCad to bare boards, assembly and use on the breadboard, will be shared on LinkedIn, GitHub, Instagram and YouTube. **Thank you, NextPCB, for supporting open hardware and the Brazilian maker community!** 🇧🇷🤝🇨🇳
+🤝 This **co-branded edition** is made **in partnership with [NextPCB](https://www.nextpcb.com/)**: the NextPCB logo is on the silkscreen of the three Protoboard 90° boards and the prototypes are manufactured by NextPCB. The whole journey, from KiCad to bare boards, assembly and use on the breadboard, will be shared on LinkedIn, GitHub, Instagram and YouTube. **Thank you, NextPCB, for supporting open hardware and the Brazilian maker community!** <img src="assets/flag-br.svg" height="14" alt="Brasil"/> 🤝 <img src="assets/flag-cn.svg" height="14" alt="China"/>
 
 📜 Licensed under **CERN-OHL-S-2.0** · Source location: <https://github.com/zatelectronic/ESP32_S3_DEVKITC_PROTOBOARD_90>
 
@@ -558,7 +584,7 @@ ESP32_S3_DEVKITC_PROTOBOARD_90/
 
 <div align="center">
 
-[![CERN-OHL-S-2.0](https://img.shields.io/badge/CERN%20OHL-S%20v2-0033A0?style=for-the-badge)](LICENSE)
+[![Licença CERN-OHL-S-2.0](assets/badges/licenca.svg)](LICENSE)
 
 </div>
 
@@ -585,16 +611,21 @@ Este projeto é **hardware aberto** sob a **CERN Open Hardware Licence Version 2
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/zat-logo-dark.png">
+  <img src="assets/zat-logo-light.png" alt="ZAT ELECTRONIC" width="280">
+</picture>
+
 **Kenneth Zat** · Engenheiro Eletrônico · Fundador da **ZAT ELECTRONIC**
 
 *"Não basta projetar o hardware, é preciso dar vida à placa."* ⚡
 
-[![Site](https://img.shields.io/badge/%F0%9F%8C%90%20Site-zatelectronic.github.io-black?style=for-the-badge)](https://zatelectronic.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kennethzat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kennethzat)
-[![YouTube](https://img.shields.io/badge/YouTube-@kennethzat-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@kennethzat)
-[![Instagram](https://img.shields.io/badge/Instagram-@ZATELECTRONIC-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/zatelectronic)
-[![GitHub](https://img.shields.io/badge/GitHub-zatelectronic-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zatelectronic)
-[![E-mail](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20E--mail-contato@zatelectronic.com.br-blue?style=for-the-badge)](mailto:contato@zatelectronic.com.br)
+[![Site](assets/badges/site.svg)](https://zatelectronic.github.io)
+[![LinkedIn](assets/badges/linkedin.svg)](https://linkedin.com/in/kennethzat)
+[![YouTube](assets/badges/youtube.svg)](https://youtube.com/@kennethzat)
+[![Instagram](assets/badges/instagram.svg)](https://instagram.com/zatelectronic)
+[![GitHub](assets/badges/github.svg)](https://github.com/zatelectronic)
+[![E-mail](assets/badges/email.svg)](mailto:contato@zatelectronic.com.br)
 
 **Em parceria com [NextPCB](https://www.nextpcb.com/)** 🤝 · ⭐ **Gostou? Deixe uma estrela no repositório!** ⭐
 
